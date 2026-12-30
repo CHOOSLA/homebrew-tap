@@ -1,25 +1,25 @@
 class Sessiontower < Formula
   desc "Find, resume and relay AI coding-agent sessions from one terminal list"
   homepage "https://github.com/CHOOSLA/sessiontower"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.2.0/sessiontower-aarch64-apple-darwin.tar.xz"
-      sha256 "7e867ae5edc2d7a5da913dca513122a23cff83e3ced68b58dfeedcdf2453ba69"
+      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.3.0/sessiontower-aarch64-apple-darwin.tar.xz"
+      sha256 "faf41fe1154a89b85e5138add2a2886a88643e3cc2e3a11a5f08de3618c74a10"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.2.0/sessiontower-x86_64-apple-darwin.tar.xz"
-      sha256 "0e6e14baf75e903d8ea2c69293b47f67f618cfaf85a5c1f663fcabd887672eef"
+      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.3.0/sessiontower-x86_64-apple-darwin.tar.xz"
+      sha256 "20edd3e79057fc1d1327c8d42bb09825d67de062d5f193ee00c86b16901d9c60"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.2.0/sessiontower-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "3c57402d4a7f353f77c97eff83231e65c7ab8a2214a9256b5466e8ab48714e1d"
+      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.3.0/sessiontower-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "8889005bdd2c4fa90aa95d110c94fecc116449622a4bc7f808e2d9f5ac16f45e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.2.0/sessiontower-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "28ba5c89d1570d7fe4286b0d4195566020b8b3d9e3a5447349861bf7223278da"
+      url "https://github.com/CHOOSLA/sessiontower/releases/download/v0.3.0/sessiontower-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "0fd4f9c7718457b481f1423f5bd51928ce8fa9e0b6dcef66b546c652506cb5fc"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
